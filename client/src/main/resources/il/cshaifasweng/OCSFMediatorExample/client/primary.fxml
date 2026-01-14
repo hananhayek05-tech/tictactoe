@@ -3,14 +3,40 @@
 <?import javafx.geometry.Insets?>
 <?import javafx.scene.control.Button?>
 <?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.GridPane?>
 <?import javafx.scene.layout.VBox?>
 
-<VBox alignment="CENTER" spacing="20.0" xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="il.cshaifasweng.OCSFMediatorExample.client.PrimaryController">
-   <children>
-      <Label text="Welcome" />
-      <Button mnemonicParsing="false" onAction="#sendWarning" text="Send me a warning!" />
-   </children>
-   <padding>
-      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
-   </padding>
+<VBox alignment="CENTER" spacing="16.0"
+      xmlns="http://javafx.com/javafx/11.0.1"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="il.cshaifasweng.OCSFMediatorExample.client.PrimaryController">
+
+    <children>
+        <Label text="Welcome" />
+        <Label fx:id="statusLabel" text="Waiting for server..." wrapText="true" />
+        <Label fx:id="roleLabel" text="Role: ?" />
+
+        <GridPane hgap="8" vgap="8" alignment="CENTER">
+
+        <children>
+                <Button fx:id="b00" text="" prefWidth="70" prefHeight="70" onAction="#click00" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <Button fx:id="b01" text="" prefWidth="70" prefHeight="70" onAction="#click01" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+                <Button fx:id="b02" text="" prefWidth="70" prefHeight="70" onAction="#click02" GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+
+                <Button fx:id="b10" text="" prefWidth="70" prefHeight="70" onAction="#click10" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <Button fx:id="b11" text="" prefWidth="70" prefHeight="70" onAction="#click11" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+                <Button fx:id="b12" text="" prefWidth="70" prefHeight="70" onAction="#click12" GridPane.rowIndex="1" GridPane.columnIndex="2"/>
+
+                <Button fx:id="b20" text="" prefWidth="70" prefHeight="70" onAction="#click20" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                <Button fx:id="b21" text="" prefWidth="70" prefHeight="70" onAction="#click21" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+                <Button fx:id="b22" text="" prefWidth="70" prefHeight="70" onAction="#click22" GridPane.rowIndex="2" GridPane.columnIndex="2"/>
+            </children>
+        </GridPane>
+
+        <Button fx:id="moveButton" text="Make Move" onAction="#makeMove" />
+    </children>
+
+    <padding>
+        <Insets bottom="20" left="20" right="20" top="20" />
+    </padding>
 </VBox>
